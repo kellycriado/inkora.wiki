@@ -6,7 +6,7 @@ Cuerpo historias de usuario:
 | Nombre                  | Registro De Usuario                   | 
 | Descripción             | Como bibliotecario, quiero registrar nuevos usuarios en el sistema para gestionar sus préstamos y datos personales (nombre, correo, teléfono)           | 
 | Criterios de aceptación | *  El sistema guarda al usuario en la base de datos y muestra un mensaje: "Usuario registrado correctamente". | 
-| Mockups                 | ![Registro De Usuario](https://github.com/kellycriado/inkora/blob/main/imagenes/inkora2.drawio.png| 
+| Mockups                 | ![Registro De Usuario](https://github.com/kellycriado/inkora/blob/main/imagenes/inkora2.drawio.png)| 
 | Autor                   | @kellycriadojimenez                       | 
 
 
