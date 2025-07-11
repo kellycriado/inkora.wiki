@@ -1,0 +1,1 @@
+![](https://github.com/kellycriado/inkora/blob/main/imagenes/Diagrama.jpg)
