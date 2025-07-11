@@ -6,7 +6,7 @@ Welcome to the inkora wiki!
 |NOMBRE                   |CORREO                         |
 |-------------------------|-------------------------------|
 |Kelly Johanna criado Jiménez | kjcriado @unicesar.edu.co |
-|Calletana López Baleta   |c.lopezb2@uniandes.edu.co      |
+|Kevin Andrey Guevara Contreras   |kaguevara@unicesar.edu.co      |
 
 
 ### Feedback semana 5
