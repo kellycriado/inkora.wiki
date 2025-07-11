@@ -3,10 +3,10 @@ Welcome to the inkora wiki!
 ## Proyecto inkora
 ### Integrantes
 
-|NOMBRE                   |CORREO                         |
+|NOMBRE                   |Rol SCRUD                        |
 |-------------------------|-------------------------------|
-|Kelly Johanna criado Jiménez | kjcriado @unicesar.edu.co |
-|Kevin Andrey Guevara Contreras   |kaguevara@unicesar.edu.co      |
+|Kelly Johanna criado Jiménez | Developer |
+|Kevin Andrey Guevara Contreras   |SCRUD master      |
 
 
 ### Feedback semana 5
